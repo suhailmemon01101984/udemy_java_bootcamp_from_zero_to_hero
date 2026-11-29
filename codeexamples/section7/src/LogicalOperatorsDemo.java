@@ -8,5 +8,6 @@ public class LogicalOperatorsDemo {
         boolean a = (num1 > 5) && ((num2 = 16) > 15); // true using short circuit AND
         boolean b = (num1 > 10) & ((num2 = 16) > 15); // false
         boolean c = (num1 < 10) || ((num2 = 18) > 15); // true using short circuit OR
+        boolean d = (num1 > 5) ^ (num2 > 10);
     }
 }
