@@ -8,5 +8,9 @@ public class BitWiseOperatorsDemo {
         int z2 = x1 | y1;
         int z3 = x1 ^ y1;
         int z4 = x1 << 2;
+        int x2 = 50;
+        int x3 = -50;
+        int z5 = x2 >> 3;
+        int z6 = x3 >> 3;
     }
 }
