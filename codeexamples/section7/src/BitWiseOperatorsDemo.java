@@ -5,5 +5,7 @@ public class BitWiseOperatorsDemo {
         int x1 = 10;
         int y1 = 6;
         int z1 = x1 & y1;
+        int z2 = x1 | y1;
+        int z3 = x1 ^ y1;
     }
 }
