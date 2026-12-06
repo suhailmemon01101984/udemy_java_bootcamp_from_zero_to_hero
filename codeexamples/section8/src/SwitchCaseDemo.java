@@ -1,13 +1,11 @@
 public class SwitchCaseDemo {
     public static void main(String[] args) {
-        String fruitName = "BLA";
+        String fruitName = "Apple";
         switch (fruitName){
             case "Banana":
-                System.out.println("$1.0 charged");
-                break;//break is required so that rest of the block doesn't execute
             case "Apple":
-                System.out.println("$1.5 charged");
-                break;
+                System.out.println("$1.0 charged");// want to charge $1 for both banana and apple
+                break;//break is required so that rest of the block doesn't execute
             case "Grapes":
                 System.out.println("$2.0 charged");
                 break;
