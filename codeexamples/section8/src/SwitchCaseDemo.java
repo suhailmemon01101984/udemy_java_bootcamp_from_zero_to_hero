@@ -1,6 +1,6 @@
 public class SwitchCaseDemo {
     public static void main(String[] args) {
-        String fruitName = "Apple";
+        String fruitName = "BLA";
         switch (fruitName){
             case "Banana":
                 System.out.println("$1.0 charged");
@@ -16,6 +16,9 @@ public class SwitchCaseDemo {
                 break;
             case "Mango":
                 System.out.println("$3.0 charged");
+                break;
+            default:
+                System.out.println("Pick a valid fruit");
                 break;
         }
     }
