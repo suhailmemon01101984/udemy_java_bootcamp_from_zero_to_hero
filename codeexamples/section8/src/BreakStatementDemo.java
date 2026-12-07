@@ -20,5 +20,15 @@ public class BreakStatementDemo {
         }else {
             System.out.println("Oops number is not found");
         }
+        outerForLoop:
+        for(int i=1; i<5; i++){
+            innerForLoop:
+            for(int j=0; j<3; j++){
+                System.out.println("i="+i+" j="+j);
+                if(i==3){
+                    break outerForLoop;
+                }
+            }
+        }
     }
 }
