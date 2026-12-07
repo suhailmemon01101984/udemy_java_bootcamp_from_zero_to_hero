@@ -12,7 +12,7 @@ public class ContinueStatementDemo {
             innerForLoop:
             for(int j=1; j<5; j++){
                 if(j==2){
-                    continue outerForLoop;
+                    continue outerForLoop; //this will stop the innerloop and go on to the next iteration of outerloop
                 }
                 System.out.println("i="+i+" j="+j);
             }
