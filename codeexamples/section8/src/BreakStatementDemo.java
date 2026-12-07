@@ -26,7 +26,8 @@ public class BreakStatementDemo {
             for(int j=0; j<3; j++){
                 System.out.println("i="+i+" j="+j);
                 if(i==3){
-                    break outerForLoop;
+                    //break outerForLoop;
+                    break;
                 }
             }
         }
