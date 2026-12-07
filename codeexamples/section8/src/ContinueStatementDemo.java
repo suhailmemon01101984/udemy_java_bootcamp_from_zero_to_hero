@@ -6,5 +6,16 @@ public class ContinueStatementDemo {
             }
             System.out.println(i);
         }
+
+        outerForLoop:
+        for(int i=1; i<5; i++){
+            innerForLoop:
+            for(int j=1; j<5; j++){
+                if(j==2){
+                    continue outerForLoop;
+                }
+                System.out.println("i="+i+" j="+j);
+            }
+        }
     }
 }
