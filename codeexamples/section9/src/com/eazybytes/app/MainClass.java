@@ -26,5 +26,8 @@ public class MainClass {
         System.out.println(MyConstants.calculateTotatCost(9.99));
         System.out.println(calculateTotatCost(9.99));//no need to put <classname>. as long as you have the above import static statements to import the method
 
+        MyOuterClass.MyInnerClass myInnerClass = new MyOuterClass.MyInnerClass(); //the moment i make myinnerclass private in myouterclass.java file this statement will not work. as long as i make myinnerclass public or protected it should work fine. protected works because mainclass and myouterclass are inside the same package. protected means code in the same package can use it, and so can subclasses, even subclasses in a different package
+        myInnerClass.display();
+
     }
 }
