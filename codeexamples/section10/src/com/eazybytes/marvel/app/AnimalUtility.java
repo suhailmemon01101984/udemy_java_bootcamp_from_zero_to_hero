@@ -7,6 +7,8 @@ import com.eazybytes.marvel.base.Animal;
 public class AnimalUtility {
     //the same method printname will work for 2 different kinds of objects whether object is of animal or object is of dog
     //printname method can accept any object of type animal or any object of type x where x is a subclass of animal eg: dog, cat, etc
+
+    //polymorphism. in this method the eat call depends on what object is being passed on to printName method. if you pass animal object then it will say animal is eating. if you pass dog object then it will say dog is eating.
     public static void printName(Animal animal) {
         System.out.println(animal.getName());
         animal.eat();
