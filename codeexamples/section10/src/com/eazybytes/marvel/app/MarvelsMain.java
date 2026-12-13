@@ -13,8 +13,8 @@ public class MarvelsMain {
         ironMan.usePower(); //ironman.java's own method
 
         Person person = new Person();
-        System.out.println(person.hashCode()); //calling a method from object.java class which all java classes inherit from
-        System.out.println(person.toString()); //calling a method from object.java class which all java classes inherit from
+        System.out.println(person.hashCode()); //calling a method from object.java class which all java classes inherit from. object class is the default superclass for every class you create
+        System.out.println(person.toString()); //calling a method from object.java class which all java classes inherit from. object class is the default superclass for every class you create
 
     }
 }
