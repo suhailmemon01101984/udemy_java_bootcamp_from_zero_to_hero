@@ -4,6 +4,7 @@ import com.eazybytes.marvel.animals.Cat;
 import com.eazybytes.marvel.animals.Dog;
 import com.eazybytes.marvel.base.Animal;
 
+//what is upcasting. upcasting is what happens when you assign object of a subclass to the superclass.
 public class UpcastingDemo {
     public static void main(String[] args) {
         Animal anm = new Animal();
