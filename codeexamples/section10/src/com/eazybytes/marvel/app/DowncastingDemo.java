@@ -14,7 +14,7 @@ public class DowncastingDemo {
         anm = dog; //upcasting
         //dog = anm; //downcasting this gives compilation error
         dog = (Dog) anm; //this work (downcasting)
-        Cat cat = (Cat) anm; // this fails upon run time, class cast exception, because anm is alread holding dog object and since we are trying to assign this dog object to cat, it won't work.
+        Cat cat = (Cat) anm; // this fails upon run time, class cast exception, because anm is already holding dog object when we executed anm = dog above and since we are trying to assign this dog object to cat, it won't work.
 
     }
 }
