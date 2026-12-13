@@ -18,7 +18,7 @@ public class UpcastingDemo {
         anm = new Dog();
         anm.setName("charlie");
         System.out.println(anm.getName());
-        anm.eat();
+        anm.eat(); //uses the overriden method eat inside dog.java
         //the same method printname works for 2 objects. one is object of animal other is object of dog
         AnimalUtility.printName(anm);
 
@@ -26,5 +26,6 @@ public class UpcastingDemo {
         cat.setName("snoopy");
         //since cat is a subclass of animal it too is able to do upcasting and call the printname method inside animalutility
         AnimalUtility.printName(cat);
+        cat.eat(); //uses the overriden method eat inside cat.java
     }
 }
