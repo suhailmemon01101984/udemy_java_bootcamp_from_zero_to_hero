@@ -24,7 +24,7 @@ public class UpcastingDemo {
 
         Cat cat = new Cat();
         cat.setName("snoopy");
-        //since cat is a subclass of animal it too is able to call the printname method inside animalutility
+        //since cat is a subclass of animal it too is able to do upcasting and call the printname method inside animalutility
         AnimalUtility.printName(cat);
     }
 }
