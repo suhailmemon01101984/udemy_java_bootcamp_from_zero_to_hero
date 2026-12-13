@@ -1,0 +1,20 @@
+package com.eazybytes.marvel.app;
+
+
+import com.eazybytes.marvel.animals.Cat;
+import com.eazybytes.marvel.animals.Dog;
+import com.eazybytes.marvel.base.Animal;
+
+//what is downcasting.opposite of upcasting. upcasting is what happens when you assign object of a subclass to the superclass.
+//downcasting is what happens when you assign object of a superclass to the subclass
+public class DowncastingDemo {
+    public static void main(String[] args) {
+        Animal anm;
+        Dog dog = new Dog();
+        anm = dog; //upcasting
+        //dog = anm; //downcasting this gives compilation error
+        dog = (Dog) anm; //this work (downcasting)
+        Cat cat = (Cat) anm; // this fails upon run time, class cast exception, because anm is alread holding dog object and since we are trying to assign this dog object to cat, it won't work.
+
+    }
+}
