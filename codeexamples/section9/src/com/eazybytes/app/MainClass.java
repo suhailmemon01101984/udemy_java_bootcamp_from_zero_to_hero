@@ -31,9 +31,20 @@ public class MainClass {
         myInnerClass.display(); //note that the moment i make myinnerclass private, i can't access this method even though it's public. because it doesn't matter the method is public if the class of this method is private you can't access it.
 
         Person person = new Person();
-        person.firstName = "john"; //this fails because inside person.java String firstName is written so that means default access modifier. since this file is in a different package vs person.java you can't access. this statement starts working the moment i change String firstName; to public String firstName;
-        person.lastName = "doe";
-        person.age = 25;
-        person.salary = 100000;
+        //person.firstName = "john"; //this fails because inside person.java String firstName is written so that means default access modifier. since this file is in a different package vs person.java you can't access. this statement starts working the moment i change String firstName; to public String firstName;
+//        person.lastName = "doe";
+//        person.age = 25;
+//        person.salary = 100000;
+
+        person.setFirstName("john");
+        person.setLastName("doe");
+        person.setAge(25);
+        person.setSalary(100000);
+
+        System.out.println(person.getFirstName());
+        System.out.println(person.getLastName());
+        System.out.println(person.getAge());
+        System.out.println(person.getSalary());
+
     }
 }
