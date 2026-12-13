@@ -21,5 +21,8 @@ public class DowncastingDemo {
             Cat cat = (Cat) anm;
         }
 
+        AnimalUtility.performAction(anm);
+        AnimalUtility.performAction(dog);
+
     }
 }

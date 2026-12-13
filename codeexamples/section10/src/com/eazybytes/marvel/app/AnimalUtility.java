@@ -11,6 +11,7 @@ public class AnimalUtility {
         System.out.println(animal.getName());
     }
 
+    //downcasting helps here because one method and it's code works for any kind of class, super class or sub class it will work
     public static void performAction(Animal animal) {
         animal.eat();
         if(animal instanceof Dog) {
