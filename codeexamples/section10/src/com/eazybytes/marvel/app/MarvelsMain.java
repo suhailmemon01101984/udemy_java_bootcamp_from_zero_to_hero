@@ -1,5 +1,6 @@
 package com.eazybytes.marvel.app;
 
+import com.eazybytes.marvel.base.Person;
 import com.eazybytes.marvel.heroes.IronMan;
 
 public class MarvelsMain {
@@ -10,6 +11,10 @@ public class MarvelsMain {
         ironMan.eat("pasta"); //inherited method from person.java
         ironMan.sleep();//inherited method from person.java
         ironMan.usePower(); //ironman.java's own method
+
+        Person person = new Person();
+        System.out.println(person.hashCode()); //calling a method from object.java class which all java classes inherit from
+        System.out.println(person.toString()); //calling a method from object.java class which all java classes inherit from
 
     }
 }
