@@ -1,7 +1,9 @@
 package com.eazybytes.marvel.app;
 
+import com.eazybytes.marvel.animals.Cat;
 import com.eazybytes.marvel.animals.Dog;
 import com.eazybytes.marvel.base.Animal;
+
 public class UpcastingDemo {
     public static void main(String[] args) {
         Animal anm = new Animal();
@@ -19,6 +21,11 @@ public class UpcastingDemo {
         anm.eat();
         //the same method printname works for 2 objects. one is object of animal other is object of dog
         AnimalUtility.printName(anm);
+
+        Cat cat = new Cat();
+        cat.setName("snoopy");
+        //since cat is a subclass of animal it too is able to call the printname method inside animalutility
+        AnimalUtility.printName(cat);
 
     }
 }
