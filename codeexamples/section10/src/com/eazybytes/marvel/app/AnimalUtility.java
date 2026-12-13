@@ -9,6 +9,7 @@ public class AnimalUtility {
     //printname method can accept any object of type animal or any object of type x where x is a subclass of animal eg: dog, cat, etc
     public static void printName(Animal animal) {
         System.out.println(animal.getName());
+        animal.eat();
     }
 
     //downcasting helps here because one method and it's code works for any kind of class, super class or sub class it will work
