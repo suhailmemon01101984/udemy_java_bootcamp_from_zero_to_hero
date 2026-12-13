@@ -17,8 +17,8 @@ public class AnimalUtility {
         if(animal instanceof Dog) {
             Dog dog = (Dog) animal;
             dog.bark();
-        } else if(animal instanceof Cat) {
-            Cat cat = (Cat) animal;
+        } else if(animal instanceof Cat cat) { // animal instanceof Cat cat is same as running: animal instanceof Cat and then running Cat cat = (Cat) animal;
+            //Cat cat = (Cat) animal;
             cat.meow();
         }
     }
