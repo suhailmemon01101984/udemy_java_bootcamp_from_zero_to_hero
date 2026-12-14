@@ -17,8 +17,8 @@ public class IronMan extends Person {
 
     @Override
     public void eat(String food) {
-        super.eat("Pasta"); //call the method in the superclass
-        System.out.println("iron man is eating the food: " + food);
+        super.eat("pasta"); //call the method in the superclass
+        System.out.println("iron man is eating the food " + food);
     }
 
     private void callOverriddenEatMethod() {

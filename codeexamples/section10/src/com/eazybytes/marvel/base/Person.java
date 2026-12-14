@@ -14,7 +14,7 @@ public class Person {
 
     //write your code in one place and change at one place. all subclasses use the same inherited method. so better usability
     public void eat(String food) {
-        System.out.println("person is eating the food" + food);
+        System.out.println("person is eating the food " + food);
     }
 
     public void walk() {
