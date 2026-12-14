@@ -21,6 +21,15 @@ public class IronMan extends Person {
         System.out.println("iron man is eating the food " + food);
     }
 
+    //overloaded methods if you press command F12 you will see 3 eat methods
+    private void eat() {
+        System.out.println("method overloading 1");
+    }
+    //overloaded methods if you press command F12 you will see 3 eat methods
+    protected void eat(String food, int quantity) {
+        System.out.println("method overloading 2");
+    }
+
     public void callOverriddenEatMethod() {
         super.eat("pasta"); //if i were to change this and remove super. then whenever this method is invoked it will call the eat method inside ironman.java instead of person.java
     }
