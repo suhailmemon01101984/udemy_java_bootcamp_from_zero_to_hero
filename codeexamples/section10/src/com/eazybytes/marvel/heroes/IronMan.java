@@ -8,4 +8,10 @@ public class IronMan extends Person {
     public void usePower() {
         System.out.println("iron man is using power");
     }
+
+    @Override //annoation indicating that we are overriding walk method in person.jave with ironman specific method walk inside ironman.java
+    //override method should not be more restricted than the same method in superclass. for eg in person, walk is public so you can't have walk inside ironman as something less than public like private protected or default
+    public void walk() {
+        System.out.println("ironwalk walking in his suit");
+    }
 }
