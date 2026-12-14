@@ -10,6 +10,7 @@ public class TestMethodHiding {
         Vehicle.start(); //calls the static method start inside vehicle.java
         vehicle.start(); //still calls the static method start inside vehicle.java. this is because since the method is a static method, java doesn't care about what object is stored inside vehicle which in this case is car.
         Car.start(); //Mehod hiding happens here...in essence the start method of vehicle gets hidden and the static method of car is called instead
-        car.start();
+        car.start(); //Mehod hiding happens here...in essence the start method of vehicle gets hidden and the static method of car is called instead
+        ((Vehicle)car).start(); //car is upcasted to Vehicle and then vehicle's static method is called.
     }
 }
