@@ -15,6 +15,7 @@ public class TestFieldHiding {
         System.out.println(vehicle.horsePower); //prints value that's inside vehicle.java which is superclass. java doesn't care if vehicle is holding car object. it just checks the type as vehicle and calls it's fields
         System.out.println(vehicle.turningRadius); //prints value that's inside vehicle.java which is superclass. java doesn't care if vehicle is holding car object. it just checks the type as vehicle and calls it's fields
         //System.out.println(vehicle.isAutomatic); //fails because there is not field like isautomatic in superclass vehicle.java. java doesn't care if vehicle is holding car object. it just checks the type as vehicle and calls it's fields
+        car.printCarDetails(); //prints value of color from both superclass and subclass
 
     }
 }

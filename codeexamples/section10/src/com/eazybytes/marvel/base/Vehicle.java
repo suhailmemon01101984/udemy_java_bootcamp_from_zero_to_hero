@@ -6,9 +6,19 @@ public class Vehicle {
     Engine engine;
 
     //the below variables are inherited by car
-    public int horsePower = 120;
-    public String color = "White";
-    public double turningRadius = 5.23;
+    public int horsePower;
+    public String color;
+    public double turningRadius;
+    public String madeFor;
+
+    public Vehicle() {
+        System.out.println("inside vehicle default constructor");
+        horsePower = 120;
+        color = "White";
+        turningRadius = 5.23;
+        madeFor = "Road";
+    }
+
 
     public static void start() {
         System.out.println("vehicle starting");
