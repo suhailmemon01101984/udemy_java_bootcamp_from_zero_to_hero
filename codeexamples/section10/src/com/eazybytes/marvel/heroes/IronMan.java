@@ -26,7 +26,7 @@ public class IronMan extends Person {
         System.out.println("method overloading 1");
     }
     //overloaded methods if you press command F12 you will see 3 eat methods
-    protected void eat(String food, int quantity) {
+    public void eat(String food, int quantity) {
         System.out.println("method overloading 2");
     }
 
