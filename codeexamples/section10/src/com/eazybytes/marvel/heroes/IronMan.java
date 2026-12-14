@@ -21,7 +21,7 @@ public class IronMan extends Person {
         System.out.println("iron man is eating the food " + food);
     }
 
-    private void callOverriddenEatMethod() {
+    public void callOverriddenEatMethod() {
         super.eat("pasta");
     }
 }
