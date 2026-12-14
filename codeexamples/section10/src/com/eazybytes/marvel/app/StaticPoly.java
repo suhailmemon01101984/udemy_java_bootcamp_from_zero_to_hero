@@ -2,6 +2,7 @@ package com.eazybytes.marvel.app;
 
 import com.eazybytes.marvel.heroes.IronMan;
 
+//Static polymorphism (compile time): method overloading
 public class StaticPoly {
     public static void main(String[] args) {
         IronMan ironMan = new IronMan();

@@ -9,18 +9,27 @@ public class IronMan extends Person {
         System.out.println("iron man is using power");
     }
 
-    @Override //annoation indicating that we are overriding walk method in person.jave with ironman specific method walk inside ironman.java
+    @Override //annotation indicating that we are overriding walk method in person.jave with ironman specific method walk inside ironman.java
     //overridden method should not be more restricted than the same method in superclass. for eg in person, walk is public so you can't have walk inside ironman as something less than public like private protected or default
     public void walk() {
         System.out.println("ironwalk walking in his suit");
     }
 
+    /*
+    Dynamic polymorphism (runtime): method overriding
+    A subclass redefines a method from its parent class with the same name and parameters.
+    When you call the method through a parent-type variable,
+    Java checks the actual object at runtime and runs that object's version.
+     */
     @Override
     public void eat(String food) {
         super.eat("pasta"); //call the method in the superclass
         System.out.println("iron man is eating the food " + food);
     }
 
+    /* Static polymorphism (compile time): method overloading
+    You define several methods with the same name but different parameters in the same class.
+    The compiler chooses the right one from the arguments you pass, before the program runs.*/
     //overloaded methods if you press command F12 you will see 3 eat methods
     private void eat() {
         System.out.println("method overloading 1");
