@@ -1,6 +1,7 @@
 package com.eazybytes.marvel.base;
 
-public class Subject {
+//you can't have abstract methods inside normal class. the class need to be an abstract class as well
+public abstract class Subject {
     public int totalMarks() {
         return 100;
     }
