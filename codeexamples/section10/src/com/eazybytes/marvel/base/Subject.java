@@ -4,6 +4,7 @@ package com.eazybytes.marvel.base;
 //also once you create a class as abstract, you can't create objects of that class. jave doesn't allow creation of objects for classes that have
 //abstract methods inside them.
 //you can create an abstract class without having any abstract methods but the reverse is not true. the moment you have one abstract method, you must create the class as abstract class
+//an abstract class can contain both kind of methods abstract methods or regular methods. regular methods aka concrete methods
 public abstract class Subject {
 
     //you cannot have private constructors defined inside abstract class. this is because whenever subclass is instantiated the first thing that runs
