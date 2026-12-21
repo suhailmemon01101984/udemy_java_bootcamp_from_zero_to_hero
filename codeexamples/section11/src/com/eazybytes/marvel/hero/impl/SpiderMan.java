@@ -16,4 +16,11 @@ public class SpiderMan implements SuperHero {
             return "spider man stopped the villain";
         }
     }
+
+    //overriding the default method created inside the interface
+    public String trackLiveLocation() {
+        String liveLocation = "MEXICO";
+        System.out.println("I am in: "+liveLocation);
+        return liveLocation;
+    }
 }
