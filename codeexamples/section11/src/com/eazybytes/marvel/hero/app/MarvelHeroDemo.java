@@ -39,5 +39,6 @@ public class MarvelHeroDemo {
     private static void invokeSuperHero(SuperHero superHero) {
         System.out.println(superHero.usePower());
         System.out.println(superHero.stopVillain('N'));
+        System.out.println(superHero.trackLiveLocation());
     }
 }
