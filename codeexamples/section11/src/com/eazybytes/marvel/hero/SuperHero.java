@@ -18,5 +18,16 @@ public interface SuperHero extends Person{
     //ironman, spiderman, captain america with the error that this is a new abstract method and by rules, it needs to be implemented in those
     //specific classes with their own logic. this is the reason why default methods were implemented. default methods is a way to change and add methods
     //to interfaces in future without causing downstream errors in other classess who are coded as implementation classess of the said interface
-    String trackLiveLocation();
+    //String trackLiveLocation();
+
+    //creating this method as default so that there is no impact to downstream implementation classes like ironman, spiderman, captainamerica
+    //the implementation classes can choose to either apply this method and override it or ignore it completely. it's their choice.
+    //default method has to have code inside it. hence it's not allowed for it to be declared as abstract.
+    //default method cannot be static as well. that way other classes can override it.
+    //default methods only allowed to be created inside interfaces not in implementation class. in the implementation class if you decide to override a default method, you can declare it as public inside the implementation class
+    default String trackLiveLocation() {
+        String liveLocation = "USA";
+        System.out.println("I am in: "+liveLocation);
+        return liveLocation;
+    }
 }
