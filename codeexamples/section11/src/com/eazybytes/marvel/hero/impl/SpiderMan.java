@@ -24,4 +24,9 @@ public class SpiderMan implements SuperHero {
         System.out.println("I am in: "+liveLocation);
         return liveLocation;
     }
+
+    public static String commonCharacteristics() {
+        return "spiderman's superhuman abilities, willingness to sacrifice!";
+    }
+
 }
