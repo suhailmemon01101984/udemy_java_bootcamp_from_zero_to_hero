@@ -1,0 +1,19 @@
+package com.eazybytes.marvel.hero.impl;
+
+import com.eazybytes.marvel.hero.SuperHero;
+
+public class SpiderMan implements SuperHero {
+    @Override
+    public String usePower() {
+        return "spider man using his power";
+    }
+
+    @Override
+    public String stopVillain(char c) {
+        if(c=='Y') {
+            return "spider man killed the villain";
+        } else {
+            return "spider man stopped the villain";
+        }
+    }
+}
