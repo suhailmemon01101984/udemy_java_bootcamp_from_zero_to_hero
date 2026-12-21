@@ -41,5 +41,7 @@ public class MarvelHeroDemo {
         System.out.println(superHero.stopVillain('N'));
         //after adding new method to interface made changes to below code
         System.out.println(superHero.trackLiveLocation());
+        //calling the static method from the interface
+        System.out.println(SuperHero.commonCharacteristics());
     }
 }

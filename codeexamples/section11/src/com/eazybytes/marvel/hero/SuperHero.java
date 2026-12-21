@@ -30,4 +30,9 @@ public interface SuperHero extends Person{
         System.out.println("I am in: "+liveLocation);
         return liveLocation;
     }
+
+    //you can create static methods as well inside interfaces. the public keyword is reduntant. all static methods are public by default
+    public static String commonCharacteristics() {
+        return "superhuman abilities, willingness to sacrifice!";
+    }
 }
