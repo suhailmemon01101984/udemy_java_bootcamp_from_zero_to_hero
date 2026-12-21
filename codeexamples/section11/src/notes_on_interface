@@ -1,0 +1,55 @@
+why should i use interface? isn't inheritance enough? explain to me with a simple example
+
+Inheritance alone isn't enough. It has two limits that interfaces solve.
+
+Problem 1: a class can only extend one parent
+
+Say you have an ElectricCar that is a Vehicle. It should also be chargeable. Java doesn't allow this:
+
+class ElectricCar extends Vehicle, ChargeableDevice { }   // compile error
+
+A class can extend only one class, but it can implement many interfaces:
+
+class ElectricCar extends Vehicle implements Chargeable { }
+Problem 2: unrelated things can share a capability
+
+A phone and an electric car can both be charged, but a phone isn't a vehicle, and a car isn't a phone. There's no sensible shared parent class.
+
+Inheritance describes what something is: a car is a vehicle. An interface describes what something can do: a car can be charged, and so can a phone.
+
+Example
+interface Chargeable {
+    void charge();
+}
+
+The interface is a contract: "anything chargeable must have a charge() method."
+
+class Vehicle {
+    void drive() { System.out.println("Driving"); }
+}
+
+class ElectricCar extends Vehicle implements Chargeable {
+    @Override
+    public void charge() { System.out.println("Car charging at station"); }
+}
+
+class Phone implements Chargeable {
+    @Override
+    public void charge() { System.out.println("Phone charging via USB"); }
+}
+
+class GasCar extends Vehicle { }   // a vehicle, but not chargeable
+
+Now one method can work with anything that's chargeable:
+
+class ChargingStation {
+    void plugIn(Chargeable device) {
+        device.charge();
+    }
+}
+ChargingStation station = new ChargingStation();
+station.plugIn(new ElectricCar());   // Car charging at station
+station.plugIn(new Phone());         // Phone charging via USB
+// station.plugIn(new GasCar());     // compile error: GasCar isn't Chargeable
+
+ChargingStation doesn't know or care what it's charging. It only cares that the object can be charged. Later you can add Laptop implements Chargeable, and the station works with it without any changes. This is dynamic polymorphism without needing a shared parent class.

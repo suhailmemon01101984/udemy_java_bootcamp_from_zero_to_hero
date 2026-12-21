@@ -1,0 +1,68 @@
+i am confused between abstraction and just regular inheritance. when i should use over another?
+
+Rule of thumb
+Regular inheritance: "Here's a working thing. Subclasses can change or add to it."
+Abstract class: "Here's a template. Subclasses must fill in the missing parts before it can be used."
+
+A good sign you need abstract is when you're about to write a placeholder method body like "???" or return 0; just to make the code compile.
+
+The confusion makes sense, because they aren't really alternatives. An abstract class still uses inheritance. The real question is:
+
+Should the parent class be a regular class or an abstract class?
+
+The deciding question
+
+Does it make sense to create an object of the parent class itself?
+
+Yes: use a regular parent class.
+No, it's only a general idea: make it abstract.
+Case 1: a regular parent makes sense
+class Car {
+    void drive() { System.out.println("Driving normally"); }
+}
+
+class SportsCar extends Car {
+    @Override
+    void drive() { System.out.println("Driving fast"); }
+}
+Car family = new Car();          // a normal car is a real thing
+Car fast = new SportsCar();
+
+A plain Car is a complete, usable object, and its drive() is a sensible default. SportsCar only changes what it needs to.
+
+Case 2: the parent should be abstract
+
+Now suppose the parent is a regular Vehicle class:
+
+class Vehicle {
+    void start() {
+        System.out.println("???");   // what does a generic vehicle do?
+    }
+}
+
+class GasCar extends Vehicle {
+    @Override
+    void start() { System.out.println("Igniting fuel"); }
+}
+
+class ElectricCar extends Vehicle {
+    // forgot to override start()
+}
+new Vehicle().start();       // ??? (a vehicle of no particular kind)
+new ElectricCar().start();   // ???  bug, and the compiler stays silent
+
+There are two problems:
+
+You had to invent a fake start() because there's no sensible default.
+Nothing forced ElectricCar to provide its own version, so the bug slipped through.
+
+Making the parent abstract fixes both:
+
+abstract class Vehicle {
+    abstract void start();   // no fake body
+}
+
+class ElectricCar extends Vehicle { }   // compile error: must implement start()
+new Vehicle();   // compile error: can't create a generic vehicle
+
+Now the compiler catches both mistakes.
