@@ -1,0 +1,87 @@
+A private method lets default and static methods share helper code without making that helper part of the interface's public API. Private interface methods were added in Java 9.
+
+The problem it solves
+
+Say two default methods need the same logic:
+
+interface Vehicle {
+    String name();
+
+    default void honk() {
+        System.out.println("[" + java.time.LocalTime.now() + "] " + name() + ": honk");
+    }
+
+    default void brake() {
+        System.out.println("[" + java.time.LocalTime.now() + "] " + name() + ": brake");
+    }
+}
+
+The formatting is duplicated. Before Java 9, you had two bad options:
+
+Keep the duplication.
+Move it into another default method, but default methods are public, so every caller could see it, and every implementing class could override it. A helper you never meant to share would become part of the interface.
+With a private method
+interface Vehicle {
+    String name();
+
+    default void honk()  { log("honk"); }
+    default void brake() { log("brake"); }
+
+    private void log(String action) {
+        System.out.println("[" + java.time.LocalTime.now() + "] " + name() + ": " + action);
+    }
+}
+class Car implements Vehicle {
+    public String name() { return "Car"; }
+}
+Car car = new Car();
+car.honk();      // [10:15:02.123] Car: honk
+car.brake();     // [10:15:02.124] Car: brake
+// car.log("x"); // compile error: log is private to the interface
+
+The helper is written once, hidden from callers, and can't be overridden by Car. This is the same encapsulation idea, applied inside an interface.
+
+-------------------------
+
+in the above example am i allowed to override the honk/brake method?
+
+Yes. honk() and brake() are default methods, and default methods are meant to be overridable. Two things to know when you do it.
+
+1. The overriding method must be public
+
+Interface methods are public, so your version must be too:
+
+class SportsCar implements Vehicle {
+    public String name() { return "SportsCar"; }
+
+    @Override
+    public void honk() {
+        System.out.println("VROOM-BEEP!");
+    }
+}
+SportsCar car = new SportsCar();
+car.honk();    // VROOM-BEEP!                      (your version)
+car.brake();   // [10:15:02.124] SportsCar: brake   (default version)
+
+You can override one default method and keep the default for the other.
+
+2. You can't call the private log() from your class
+
+log() is private to the interface, so this won't compile:
+
+@Override
+public void honk() {
+    log("loud honk");   // compile error: log is private in Vehicle
+}
+
+If you want to keep the default behavior and add to it, call the interface's version with Vehicle.super:
+
+@Override
+public void honk() {
+    Vehicle.super.honk();               // runs the default honk(), which uses log()
+    System.out.println("...and flashes headlights");
+}
+[10:15:02.123] SportsCar: honk
+...and flashes headlights
+
+The syntax is InterfaceName.super.method(), not just super.honk(). That's because a class can implement several interfaces, so Java needs to know which interface's default you mean.
