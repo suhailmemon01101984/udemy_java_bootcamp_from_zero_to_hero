@@ -22,6 +22,8 @@ public class MarvelHeroDemo {
         //you can run the above code and it will work fine. and below code and it works fine as well. in below code you are create instance
         //of an interface and assigning it a object of ironman or spiderman or captainamerica and calling the invokesuperhero method which takes any object of type Superhero (which ironman, spiderman and captain america are because they each have implemented the superhero interface) which will call
         //the usepower and stopvillain method of the individual subclassess defined in ironman.java, spiderman.java, captainamerica.java (the subclasses that implemented the interface superhero in them)
+        //if tomorrow i decide to implement another superhero like superman all i have to do is create superman.java and make sure it implements the superhero interface, implement it's own verison of userpower and stopvillain
+        //and then come here and call the same invokesuperhero method but pass object reference of superman to it.
         SuperHero ironMan = new IronMan();
         invokeSuperHero(ironMan);
 
