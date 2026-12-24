@@ -8,6 +8,7 @@ public class ArrayCopyDemo {
         newArray = copyArrayUsingLoop(oldArray,newArray);
         //much easier way to copy arrays using the arraycopy method
         //source array, source start position, target array, target start position, how many elements to copy
+        //using arraycopy you can either fully copy or do a partial copy by palying with the start positions and how many elements to copy
         System.arraycopy(oldArray, 0, targetArray, 0, oldArray.length);
         for(int num: newArray) {
             System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
