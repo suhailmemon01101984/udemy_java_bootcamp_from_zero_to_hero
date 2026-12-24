@@ -15,6 +15,6 @@ public class ArrayBasics {
         char[] grades;
         String[] names;
         int length = 100;
-        Person[] persons = new Person[length]; //array of class objects capable to store 100 person objects
+        Person[] persons = new Person[length*2]; //array of class objects capable to store 200 person objects
     }
 }
