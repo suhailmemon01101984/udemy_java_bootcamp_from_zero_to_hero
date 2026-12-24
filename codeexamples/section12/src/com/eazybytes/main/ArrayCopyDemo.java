@@ -4,8 +4,15 @@ public class ArrayCopyDemo {
     public static void main(String[] args) {
         int[] oldArray = {1,2,3,4,5};
         int[] newArray = new int[oldArray.length+5];
+        int[] targetArray = new int[oldArray.length+5];
         newArray = copyArrayUsingLoop(oldArray,newArray);
+        //much easier way to copy arrays using the arraycopy method
+        //source array, source start position, target array, target start position, how many elements to copy
+        System.arraycopy(oldArray, 0, targetArray, 0, oldArray.length);
         for(int num: newArray) {
+            System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
+        }
+        for(int num: targetArray) {
             System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
         }
     }
