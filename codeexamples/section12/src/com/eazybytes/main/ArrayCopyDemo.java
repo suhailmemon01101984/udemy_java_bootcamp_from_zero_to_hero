@@ -1,5 +1,5 @@
 package com.eazybytes.main;
-
+//how to copy arrays using loops
 public class ArrayCopyDemo {
     public static void main(String[] args) {
         int[] oldArray = {1,2,3,4,5};
