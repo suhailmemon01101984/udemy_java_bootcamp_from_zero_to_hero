@@ -18,7 +18,7 @@ public class ArrayCopyDemo {
         //basically pass the input array you want to copy and specify how many elements you need copied.
         int[] targetArray1 = Arrays.copyOf(oldArray, oldArray.length+5);
 
-        //if you want to copy a range of elements do this from 1st index to 3rd index
+        //if you want to copy a range of elements do this from 1st index to 3rd index so values: 2, 3 and 4 are copied
         int[] targetArray2 = Arrays.copyOfRange(oldArray,1,4);
 
         for(int num: newArray) {
@@ -28,6 +28,9 @@ public class ArrayCopyDemo {
             System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
         }
         for(int num: targetArray1) {
+            System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
+        }
+        for(int num: targetArray2) {
             System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
         }
     }
