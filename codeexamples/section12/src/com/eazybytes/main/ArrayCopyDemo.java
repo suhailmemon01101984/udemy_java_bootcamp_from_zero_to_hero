@@ -15,6 +15,7 @@ public class ArrayCopyDemo {
         System.arraycopy(oldArray, 0, targetArray, 0, oldArray.length);
 
         //another simpler method to copy arrays
+        //basically pass the input array you want to copy and specify how many elements you need copied.
         int[] targetArray1 = Arrays.copyOf(oldArray, oldArray.length+5);
 
         for(int num: newArray) {
