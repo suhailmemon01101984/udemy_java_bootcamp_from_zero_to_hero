@@ -15,5 +15,6 @@ public class ArrayLengthDemo {
         int[] emptyArray = {};
         System.out.println(grades.length);//0
         System.out.println(emptyArray.length);//0
+        System.out.println(names);
     }
 }
