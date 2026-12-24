@@ -12,8 +12,8 @@ public class ArrayForLoopDemo {
             System.out.println("Index: " + i + " Element: " + names[i]); //prints null as default value
         }
         //for each loop below. simpler version of above to iterate over elements of an array
-        for(String str : names) {
-            System.out.println(str);
+        for(String name : names) {
+            System.out.println(name);
         }
     }
 }
