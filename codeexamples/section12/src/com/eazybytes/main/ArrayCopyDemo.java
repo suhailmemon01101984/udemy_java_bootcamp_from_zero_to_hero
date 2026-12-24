@@ -1,4 +1,7 @@
 package com.eazybytes.main;
+
+import java.util.Arrays;
+
 //how to copy arrays using loops
 public class ArrayCopyDemo {
     public static void main(String[] args) {
@@ -10,10 +13,17 @@ public class ArrayCopyDemo {
         //source array, source start position, target array, target start position, how many elements to copy
         //using arraycopy you can either fully copy or do a partial copy by palying with the start positions and how many elements to copy
         System.arraycopy(oldArray, 0, targetArray, 0, oldArray.length);
+
+        //another simpler method to copy arrays
+        int[] targetArray1 = Arrays.copyOf(oldArray, oldArray.length+5);
+
         for(int num: newArray) {
             System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
         }
         for(int num: targetArray) {
+            System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
+        }
+        for(int num: targetArray1) {
             System.out.println(num);//first 5 elements copied into new array remaining 5 elements are 0
         }
     }
