@@ -14,7 +14,8 @@ public class SortDemo {
         for(int i=0; i<largerArray.length; i++) {
             largerArray[i] = random.nextInt(1000000);
         }
-        Arrays.parallelSort(largerArray);
         System.out.println(Arrays.toString(largerArray));
+        Arrays.parallelSort(largerArray);
+        System.out.println(Arrays.toString(largerArray));//sorted array. use parallel sort when you need to sort through large number of array elements. much faster than regular sort
     }
 }
