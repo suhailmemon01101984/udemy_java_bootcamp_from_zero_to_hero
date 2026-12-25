@@ -18,7 +18,6 @@ public class AddMatricesDemo {
                 sumArray[i][j]=array1[i][j] + array2[i][j];
             }
         }
-
         System.out.println(Arrays.deepToString(sumArray));
     }
 }
