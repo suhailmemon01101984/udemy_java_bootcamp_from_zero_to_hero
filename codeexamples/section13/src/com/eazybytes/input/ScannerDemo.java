@@ -10,5 +10,6 @@ public class ScannerDemo {
         System.out.println("enter your age:");
         int age = sc.nextInt();
         System.out.println("Hello "+name+" You age is "+age+" years old");
+        sc.close();
     }
 }
