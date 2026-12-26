@@ -9,7 +9,7 @@ public class MultipleCatchDemo {
         try {
             input.toUpperCase();
         } catch(NullPointerException ex) {
-            logger.severe("the value of input is null");
+            logger.severe("the value of input is null. a null pointer exception occured");
         }
     }
 }
