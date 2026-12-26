@@ -15,7 +15,7 @@ public class ExceptionDemo {
             //System.out.println(ex.getCause());
             //System.out.println(ex.getStackTrace());
             ex.printStackTrace();
-            System.out.println("exception handled");
+            System.out.println("please provide input in numerical format and try again");
         }
 
     }
