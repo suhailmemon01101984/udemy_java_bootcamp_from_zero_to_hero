@@ -13,7 +13,7 @@ public class ExceptionDemo {
             int number = scanner.nextInt();//runtime exception if you enter alphabetical input
             System.out.println(number);
             scanner.close();
-        }catch (InputMismatchException ex) {
+        }catch (InputMismatchException ex) { //this catch block only executed if input mismatch happens. if you need this catch block to be executed for any kind of exception then replace catch (InputMismatchException ex) with catch (Exception ex). then this catch block will execute in case any exception happens not just input mismatch
             //System.out.println(ex.getCause());
             //System.out.println(ex.getStackTrace());
             ex.printStackTrace();
