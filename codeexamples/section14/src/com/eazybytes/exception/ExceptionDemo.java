@@ -6,7 +6,7 @@ public class ExceptionDemo {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter a number");
-        int number = scanner.nextInt();
+        int number = scanner.nextInt();//runtime exception if you enter alphabetical input
         System.out.println(number);
         scanner.close();
     }
