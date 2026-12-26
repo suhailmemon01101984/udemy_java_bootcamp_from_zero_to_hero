@@ -15,5 +15,6 @@ public class BufferedReaderSumDemo {
         int num1 = Integer.parseInt(input1);
         int num2 = Integer.parseInt(input2);
         System.out.println(num1+num2);
+        bf.close();
     }
 }
