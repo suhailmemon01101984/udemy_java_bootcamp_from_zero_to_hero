@@ -7,7 +7,7 @@ import java.util.logging.Logger;
 public class TryWithResourcesDemo {
     private static Logger logger = Logger.getLogger(TryWithResourcesDemo.class.getName());
     public static void main(String[] args) {
-        try(Scanner scanner = new Scanner(System.in)){ //no need for final block if you do try with resources. scanner connection will close in all scenarios if you do try like this
+        try(Scanner scanner = new Scanner(System.in)){ //no need for final block if you do try with resources mentioned inside parantheses. scanner connection will close in all scenarios if you do try like this
             System.out.println("Enter a number");
             int number = scanner.nextInt();//runtime exception if you enter alphabetical input
             System.out.println(number);
