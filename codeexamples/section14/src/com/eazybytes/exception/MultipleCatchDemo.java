@@ -16,6 +16,9 @@ public class MultipleCatchDemo {
             logger.severe("the value of input is null. a null pointer exception occured");
         } catch (StringIndexOutOfBoundsException ex) {
             logger.severe("StringIndexOutOfBoundsException occured. please check your data");
+        } catch(Exception ex) {
+            //basically define any number of catch blocks for specific exceptions finally do a generic exception catch block as well
+            logger.severe("Exception occured. please check your data"); //make sure generic exception is the last exception catch block not the first.
         }
     }
 }
