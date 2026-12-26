@@ -16,5 +16,6 @@ public class BufferedReaderEvenOddDemo {
         }else {
             System.out.println("odd number");
         }
+        bf.close();
     }
 }
