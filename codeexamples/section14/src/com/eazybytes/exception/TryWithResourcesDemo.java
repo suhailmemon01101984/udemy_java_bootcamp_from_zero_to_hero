@@ -7,7 +7,9 @@ import java.util.logging.Logger;
 public class TryWithResourcesDemo {
     private static Logger logger = Logger.getLogger(TryWithResourcesDemo.class.getName());
     public static void main(String[] args) {
-        try(Scanner scanner = new Scanner(System.in)){ //no need for final block if you do try with resources mentioned inside parantheses. scanner connection will close in all scenarios if you do try like this
+        //the below try block is a try with resources block it has the resource scanner declaration in the parantheses. whenever you do try with resources, the catch block and finally block are both optional.
+        //if you just have a regular try block though then catch block is mandatory and finally is optional
+        try(Scanner scanner = new Scanner(System.in)){ //no need for final block if you do try with resources mentioned inside parantheses. scanner connection will close in all scenarios if you do try like this. you can still do a finally section as well for other scenarios but as far as making sure that connections of resources are closed you don't need to do that.
             System.out.println("Enter a number");
             int number = scanner.nextInt();//runtime exception if you enter alphabetical input
             System.out.println(number);
