@@ -1,13 +1,22 @@
 package com.eazybytes.exception;
 
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class ExceptionDemo {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        System.out.println("Enter a number");
-        int number = scanner.nextInt();//runtime exception if you enter alphabetical input
-        System.out.println(number);
-        scanner.close();
+        try{
+            Scanner scanner = new Scanner(System.in);
+            System.out.println("Enter a number");
+            int number = scanner.nextInt();//runtime exception if you enter alphabetical input
+            System.out.println(number);
+            scanner.close();
+        }catch (InputMismatchException ex) {
+            //System.out.println(ex.getCause());
+            //System.out.println(ex.getStackTrace());
+            ex.printStackTrace();
+            System.out.println("exception handled");
+        }
+
     }
 }
