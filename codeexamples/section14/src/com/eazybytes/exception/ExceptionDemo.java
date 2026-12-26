@@ -7,8 +7,9 @@ import java.util.logging.Logger;
 public class ExceptionDemo {
     private static Logger logger = Logger.getLogger(ExceptionDemo.class.getName());
     public static void main(String[] args) {
+        Scanner scanner = null; //this is written here so that finally block can access this scanner object.
         try{
-            Scanner scanner = new Scanner(System.in);
+            scanner = new Scanner(System.in);
             System.out.println("Enter a number");
             int number = scanner.nextInt();//runtime exception if you enter alphabetical input
             System.out.println(number);
@@ -19,6 +20,11 @@ public class ExceptionDemo {
             ex.printStackTrace();
             logger.severe("please provide input in numerical format and try again");
             //System.out.println("please provide input in numerical format and try again");
+        }finally { //this block is optional. finally is always executed
+            logger.info("finally block being executed");
+            if(scanner != null) {
+                scanner.close();
+            }
         }
 
     }
