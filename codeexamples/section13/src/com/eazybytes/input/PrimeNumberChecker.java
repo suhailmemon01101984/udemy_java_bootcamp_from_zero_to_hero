@@ -17,6 +17,7 @@ public class PrimeNumberChecker {
         }else {
             System.out.println("number is not prime");
         }
+        bf.close();
     }
 
     private static boolean isPrime(int num) {
