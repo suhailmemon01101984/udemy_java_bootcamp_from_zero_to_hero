@@ -5,11 +5,17 @@ import java.util.logging.Logger;
 public class MultipleCatchDemo {
     private static Logger logger = Logger.getLogger(MultipleCatchDemo.class.getName());
     public static void main(String[] args) {
-        String input=null;
+        String input=null; //this triggers the first catch block if you comment out the input="suhail" statement below
         try {
+            input="suhail";
             input.toUpperCase();
+            logger.info(input);
+            input = input.substring(1,10);//this will trigger the second catch block
+            logger.info(input);
         } catch(NullPointerException ex) {
             logger.severe("the value of input is null. a null pointer exception occured");
+        } catch (StringIndexOutOfBoundsException ex) {
+            logger.severe("StringIndexOutOfBoundsException occured. please check your data");
         }
     }
 }
