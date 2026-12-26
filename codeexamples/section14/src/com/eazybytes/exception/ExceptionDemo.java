@@ -2,8 +2,10 @@ package com.eazybytes.exception;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
+import java.util.logging.Logger;
 
 public class ExceptionDemo {
+    private static Logger logger = Logger.getLogger(ExceptionDemo.class.getName());
     public static void main(String[] args) {
         try{
             Scanner scanner = new Scanner(System.in);
@@ -15,7 +17,8 @@ public class ExceptionDemo {
             //System.out.println(ex.getCause());
             //System.out.println(ex.getStackTrace());
             ex.printStackTrace();
-            System.out.println("please provide input in numerical format and try again");
+            logger.severe("please provide input in numerical format and try again");
+            //System.out.println("please provide input in numerical format and try again");
         }
 
     }
