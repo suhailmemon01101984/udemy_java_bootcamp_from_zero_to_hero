@@ -11,7 +11,7 @@ public class ThrowDemo {
         String num2 = sc.next();
         Division division = new Division();
         if(num2.equals("0")) {
-            throw new ArithmeticException("Division by zero bro fix this"); //manually throw the arithmetic exception yourself using the throw keyword instead of depdning on the arithmetic exception in division.java.
+            throw new ArithmeticException("Division by zero bro fix this"); //manually throw the arithmetic exception yourself using the throw keyword along with a custom message instead of depending on the arithmetic exception in division.java.
         }
         System.out.println(division.divide(num1,num2));
     }
