@@ -4,6 +4,7 @@ import java.io.*;
 
 //whenever you are coding some logic that java thinks could result into a checked exception, java will force
 //you to either handle that exception with a catch block or using throws keyword
+//examples: ioexception, filenotfoundexception, sqlexception
 public class CheckedExceptionDemo {
     public static void main(String[] args) /*for checked exception either add this statement:-> throws IOException or add the catch block below*/ {
         //try with resources statement. no need to worry about connection closing
