@@ -2,6 +2,7 @@ package com.eazybytes.exception;
 
 import java.util.Scanner;
 //use throw keyword to explicitly throw an exception. generally you use throw keyword when you want to define custom exceptions
+//use throw in method body but throws is used in method signature
 public class ThrowDemo {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
